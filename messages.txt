@@ -1,7 +1,3 @@
-test 
-for 
-test 
-maker 
-salsa 
-not 
-war
+Hello World!
+Golang is awesome
+Test
